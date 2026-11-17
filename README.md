@@ -5,11 +5,11 @@
 #Claude #ClaudeCode #ClaudeDesktop #Automation #NoCode #AI
 
 <p align="center">
-  <img src="./assets/readme-claude-book-3d.png" alt="클로드 부려먹기의 기술 3D 표지" width="320"/>
+  <a href="https://www.yes24.com/product/goods/201061183"><img src="./assets/readme-claude-book-3d.png" alt="클로드 부려먹기의 기술 3D 표지" width="320"/></a>
 </p>
 
 <p align="center">
-  <b>『클로드 부려먹기의 기술』</b> 2026년 11월 출간 예정 (한빛미디어)
+  <b>『클로드 부려먹기의 기술』</b> 한빛미디어, <a href="https://www.yes24.com/product/goods/201061183">예약 판매 중</a>
 </p>
 
 <p align="center">
@@ -33,11 +33,9 @@
 ## 📚 책 실습 가이드 — 『클로드 부려먹기의 기술』
 
 - 저자: 임정
-- **2026년 11월 출간 예정** (한빛미디어)
+- **[예약 판매 중](https://www.yes24.com/product/goods/201061183)** (한빛미디어)
 - 같은 내용을 영상으로 따라 하는 VOD 강의 [〈클로드가 다 해줌 : 하루 1시간 6일 완성〉](https://www.hanbit.co.kr/product/C2240643131?utm_source=github&utm_medium=readme&utm_campaign=claude_dahaejum_author&utm_content=claude_playbook)(한빛앤)
 - 코딩을 모르는 직장인을 위한 노코드 관점의 클로드 자동화 실습서. 〈n8n이 다 해줌〉 후속작
-
-> 출간 준비 중입니다. 각 장의 실습 자료는 출간에 맞춰 채워집니다.
 
 | 장 / Ch. | 유즈케이스 / Use case | 주요 기능 / Features | 링크 / Link |
 |----|-----------|------------|------|
