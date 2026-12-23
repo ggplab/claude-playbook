@@ -1,31 +1,22 @@
 # Claude Playbook
 
-한빛미디어 『클로드 부려먹기의 기술』 책 실습 자료와 클로드 스킬·자동화 레시피를 함께 제공합니다.
-
-#Claude #ClaudeCode #ClaudeDesktop #Automation #NoCode #AI
+한빛미디어 『클로드 부려먹기의 기술』 책과 〈클로드가 다 해줌 : 하루 1시간 6일 완성〉 VOD 자료를 함께 제공합니다.
 
 <p align="center">
-  <img src="./assets/readme-claude-book-3d.png" alt="클로드 부려먹기의 기술 3D 표지" width="320"/>
+  <a href="https://www.yes24.com/product/goods/201061183"><img src="./assets/readme-claude-book-3d.png" alt="클로드 부려먹기의 기술 3D 표지" width="320"/></a>
 </p>
 
 <p align="center">
-  <b>『클로드 부려먹기의 기술』</b> 2026년 11월 출간 예정 (한빛미디어)
+  <b>『클로드 부려먹기의 기술』</b> 한빛미디어, <a href="https://www.yes24.com/product/goods/201061183">판매 중</a>
 </p>
 
 <p align="center">
   <a href="https://www.hanbit.co.kr/product/C2240643131?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=claude_dahaejum_author&amp;utm_content=claude_playbook"><img src="./assets/readme-vod-claude.png" alt="VOD 강의 클로드가 다 해줌 : 하루 1시간 6일 완성 (한빛앤)" title="VOD 강의 〈클로드가 다 해줌 : 하루 1시간 6일 완성〉" height="230"/></a>
   &nbsp;&nbsp;
-  <a href="https://wikidocs.net/book/21365"><img src="./assets/readme-skill-guidebook-3d.png" alt="클로드 코덱스 스킬 가이드북 (위키독스 무료 공개)" title="〈클로드 코덱스 스킬 가이드북〉 위키독스" height="230"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.yes24.com/product/goods/185269651"><img src="./assets/readme-n8n-book-3d.png" alt="n8n이 다 해줌 (한빛미디어)" title="『n8n이 다 해줌』 YES24" height="230"/></a>
 </p>
 
 <p align="center">
   <a href="https://www.hanbit.co.kr/product/C2240643131?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=claude_dahaejum_author&amp;utm_content=claude_playbook">VOD 강의 〈클로드가 다 해줌〉</a>
-  &nbsp;|&nbsp;
-  <a href="https://wikidocs.net/book/21365">〈클로드 코덱스 스킬 가이드북〉</a>
-  &nbsp;|&nbsp;
-  <a href="https://www.yes24.com/product/goods/185269651">『n8n이 다 해줌』</a>
 </p>
 
 ---
@@ -33,11 +24,9 @@
 ## 📚 책 실습 가이드 — 『클로드 부려먹기의 기술』
 
 - 저자: 임정
-- **2026년 11월 출간 예정** (한빛미디어)
+- **[『클로드 부려먹기의 기술』](https://www.yes24.com/product/goods/201061183)** (한빛미디어)
 - 같은 내용을 영상으로 따라 하는 VOD 강의 [〈클로드가 다 해줌 : 하루 1시간 6일 완성〉](https://www.hanbit.co.kr/product/C2240643131?utm_source=github&utm_medium=readme&utm_campaign=claude_dahaejum_author&utm_content=claude_playbook)(한빛앤)
 - 코딩을 모르는 직장인을 위한 노코드 관점의 클로드 자동화 실습서. 〈n8n이 다 해줌〉 후속작
-
-> 출간 준비 중입니다. 각 장의 실습 자료는 출간에 맞춰 채워집니다.
 
 | 장 / Ch. | 유즈케이스 / Use case | 주요 기능 / Features | 링크 / Link |
 |----|-----------|------------|------|
@@ -124,9 +113,10 @@
 |------|--------|------|
 | **Free** | $0 | 가볍게 체험해 보기 |
 | **Pro** | $20 / 월 (연 $200) | 일상 업무용 — 대부분 여기서 충분 |
-| **Max** | $100 (5×) ~ $200 (20×) | 하루 종일 헤비하게 쓰는 사람 |
+| **Max** | $100 (5×) | 하루 종일 헤비하게 쓰는 사람 |
+| **Ultra** | $200 (10×) | 모든 업무를 클로드로 쓰는 사람 |
 
-> 2026년 5월 기준이며 변동될 수 있습니다. 최신 정보는 [claude.com/pricing](https://claude.com/pricing).
+> 2026년 11월 기준이며 변동될 수 있습니다. 최신 정보는 [claude.com/pricing](https://claude.com/pricing).
 
 ---
 
